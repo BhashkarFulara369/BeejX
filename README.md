@@ -10,7 +10,12 @@ BeejX is an **Offline-First** Super App designed to empower the 400 million smal
 
 ---
 ### LIVE DEMO
+<div align="center">
+
 https://github.com/user-attachments/assets/7eab8915-b94a-436f-8e95-f1eca1542a04
+
+</div>
+
 
 ## 🚀 The Problem
 While the world talks about "Cloud AI," a farmer in a remote hill village in Uttarakhand has **no signal**.
