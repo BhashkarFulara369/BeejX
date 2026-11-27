@@ -2,8 +2,11 @@
   <img src="assets/icon.png" width="150" alt="BeejX Icon" />
 </p>
 
-#  BeejX: The Offline AI Ecosystem for Indian Farmers
+<div align="center">
+  <a href=" https://drive.google.com/drive/folders/1k58rX1aGKc7jsKhtQSbS2weFathQQJfV?usp=sharing">Download NOW (click me) </a>
+</div>
 
+#  BeejX: The Offline AI Ecosystem for Indian Farmers
 > **"Digital Agriculture shouldn't stop where the Internet stops."**
 
 BeejX is an **Offline-First** Super App designed to empower the 400 million smallholder farmers in India who struggle with connectivity. It combines **Edge AI** (On-device LLMs), **IoT** (Soil Monitoring), and **Computer Vision** (Disease Detection) into a single, seamless Flutter application.
