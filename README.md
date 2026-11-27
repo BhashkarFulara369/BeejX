@@ -9,6 +9,8 @@
 BeejX is an **Offline-First** Super App designed to empower the 400 million smallholder farmers in India who struggle with connectivity. It combines **Edge AI** (On-device LLMs), **IoT** (Soil Monitoring), and **Computer Vision** (Disease Detection) into a single, seamless Flutter application.
 
 ---
+### LIVE DEMO
+https://github.com/user-attachments/assets/7eab8915-b94a-436f-8e95-f1eca1542a04
 
 ## 🚀 The Problem
 While the world talks about "Cloud AI," a farmer in a remote hill village in Uttarakhand has **no signal**.
